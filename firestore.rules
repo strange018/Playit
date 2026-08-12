@@ -1,0 +1,9 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /venue_messages/{messageId} {
+      allow read, create: if true;
+      allow update, delete: if false;
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "KhelPatna - Sports Court Booking Marketplace",
+  "description": "Patna's premier sports facility marketplace for booking badminton, cricket, football, tennis courts with real-time slot locking, find-players games, venue owner dashboard, and admin management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
